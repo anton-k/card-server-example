@@ -1,0 +1,23 @@
+[package]
+name = "card-server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hyper = { version = "1.8.1", features = ["full"] }
+tokio = { version = "1.49.0", features = ["full"] }
+http-body-util = "0.1"
+bytes = "1"
+rand = "0.10.0"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+thread-rng = "0.0.0"
+serde_macros = { version = "0.8.0", optional = true }
+rustc-serialize = "*"
+axum = { version = "0.8.8", features = ["macros"]}
+chrono = { version = "0.4.41", features = ["serde"] }
+uuid = { version = "1.17.0", features = ["serde", "v4"] }
+tower = { version = "0.5.2", features = ["util", "timeout"] }
+tower-http = { version = "0.6.1", features = ["add-extension", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
